@@ -70,7 +70,7 @@ $ ./start.sh
 
 ## Advanced & Troubleshooting
 
-### Can I fly around in the test server to check integrity, but not unlock any advancements?
+### Can I fly around in the test server to check integrity, but not unlock any advancements e.g. from exploration?
 You can make a backup of your player data file (`2.2.2/playerdata/<uuid>.dat`). After you're done, move the backup back to the `playerdata` folder.
 
 ### I made a mistake and now the world folder is corrupted!
