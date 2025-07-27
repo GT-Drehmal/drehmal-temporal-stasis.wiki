@@ -72,4 +72,5 @@ git restore --source=<branch> --worktree data/scoreboard.dat
 @everyone The server has been reset to a backup around [time] ago ([optional timestamp]). As a reminder of the #rules, [nature of the incident]. If you have any questions or concerns and would like to speak with an admin privately, please contact us using the #mod-mail channel or the @[DM 4 Help] Runic Bot#4959.
 ```
 ### Additional Notes
-- Do *NOT* use the fastback mod's own `backup restore` command. This command creates a *copy* of the entire world repository in a folder in `/tmp`, which is an in-RAM file system. If you had to use this command for any reason (e.g. to check multiple snapshots and find a usable one), **delete the restored folder before restarting the server**, as leaving it there drastically increases the odds of crashes due to OOM.
+- Do *NOT* use the fastback mod's own `backup restore` command. This command creates a *copy* of the entire world repository in a folder in `/tmp`, which is an in-RAM file system.
+  - If you had to use this command for any reason (e.g. to check multiple snapshots and find a usable one), **delete the restored folder before restarting the server**, as leaving it there drastically increases the odds of crashes due to OOM.
